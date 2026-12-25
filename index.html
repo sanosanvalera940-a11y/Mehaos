@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#111114">
+  <title>MehaOS</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <div id="lockScreen" class="lock-screen">
+    <div class="lock-date" id="lockDate"></div>
+    <div class="lock-time" id="lockTime">12:00</div>
+    <div class="lock-hint">Проведите вверх, чтобы открыть</div>
+  </div>
+
+  <main id="homeScreen" class="home-screen hidden">
+
+    <header class="status-bar">
+      <span id="statusTime">12:00</span>
+      <span>●●●  Wi-Fi  ▰</span>
+    </header>
+
+    <section class="widget">
+      <div id="homeDate"></div>
+      <div id="homeClock"></div>
+      <div class="widget-caption">MEHAOS</div>
+    </section>
+
+    <section class="app-grid" id="appGrid">
+
+      <button class="app-icon" data-app="phone">
+        <span class="icon green">☎</span>
+        <span>Телефон</span>
+      </button>
+
+      <button class="app-icon" data-app="messages">
+        <span class="icon green">●</span>
+        <span>Сообщения</span>
+      </button>
+
+      <button class="app-icon" data-app="photos">
+        <span class="icon">🌈</span>
+        <span>Фото</span>
+      </button>
+
+      <button class="app-icon" data-app="camera">
+        <span class="icon">📷</span>
+        <span>Камера</span>
+      </button>
+
+      <button class="app-icon" data-app="settings">
+        <span class="icon">⚙</span>
+        <span>Настройки</span>
+      </button>
+
+      <button class="app-icon" data-app="calculator">
+        <span class="icon">＋</span>
+        <span>Калькулятор</span>
+      </button>
+
+      <button class="app-icon" data-app="notes">
+        <span class="icon">📝</span>
+        <span>Заметки</span>
+      </button>
+
+      <button class="app-icon" data-app="browser">
+        <span class="icon">🌐</span>
+        <span>Safari</span>
+      </button>
+
+    </section>
+
+    <section class="dock">
+      <button data-app="phone">☎</button>
+      <button data-app="messages">●</button>
+      <button data-app="browser">🌐</button>
+      <button data-app="settings">⚙</button>
+    </section>
+
+  </main>
+
+  <section id="appWindow" class="app-window hidden">
+    <header class="app-header">
+      <button id="backButton">‹</button>
+      <span id="appTitle">Приложение</span>
+      <span></span>
+    </header>
+    <div id="appContent" class="app-content"></div>
+  </section>
+
+  <section id="controlCenter" class="control-center hidden">
+    <div class="cc-handle"></div>
+    <h2>Пункт управления</h2>
+    <div class="cc-grid">
+      <button class="cc-toggle">✈️<small>Авиарежим</small></button>
+      <button class="cc-toggle">◉<small>Wi-Fi</small></button>
+      <button class="cc-toggle">ᛒ<small>Bluetooth</small></button>
+      <button class="cc-toggle">◐<small>Фокус</small></button>
+    </div>
+    <label>Яркость</label>
+    <input type="range" min="10" max="100" value="85">
+    <label>Громкость</label>
+    <input type="range" min="0" max="100" value="60">
+    <button id="closeCC">Закрыть</button>
+  </section>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
